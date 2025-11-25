@@ -1,0 +1,30 @@
+apm-server:
+  host: "0.0.0.0:8200"
+  rum:
+    enabled: true
+    allow_origins: ['*']
+    allow_headers: ['*']
+    library_pattern: "node_modules|bower_components|~"
+    exclude_from_grouping: "^/webpack"
+    source_mapping:
+      enabled: false
+  kibana:
+    enabled: true
+    host: "http://kibana:5601"
+  auth:
+    anonymous:
+      enabled: true
+      allow_agent: ['rum-js', 'js-base', 'iOS/swift', 'apm-agent-js']
+      allow_service: ['*']
+
+output.elasticsearch:
+  hosts: ["https://es01:9200"]
+  username: "elastic"
+  password: "${ELASTIC_PASSWORD}"
+  ssl:
+    certificate_authorities: ["/usr/share/apm-server/certs/ca/ca.crt"]
+    verification_mode: certificate
+
+logging:
+  level: info
+  to_stderr: true

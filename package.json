@@ -1,0 +1,16 @@
+{
+  "name": "kibana-lab",
+  "version": "1.0.0",
+  "description": "Este proyecto incluye una aplicación Ruby on Rails de una tienda de zapatos integrada con Elasticsearch, Kibana y APM para monitoreo y telemetría.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer": "^24.30.0"
+  }
+}
